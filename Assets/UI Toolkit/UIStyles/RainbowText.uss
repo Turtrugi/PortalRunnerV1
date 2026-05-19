@@ -1,0 +1,36 @@
+.rainbow-label {
+    animation-name: rainbow-cycle;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    -unity-animation-fill-mode: forwards;
+}
+
+.button {
+    font-size: 100px;
+    -unity-font: url("project://database/Assets/Font/m5x7.ttf?fileID=12800000&guid=7224504a8809d714b8ea792cad0452cf&type=3#m5x7");
+    -unity-font-definition: initial;
+    position: absolute;
+    width: 50%;
+    top: 274px;
+    left: 25%;
+    background-image: url("project://database/Assets/Art/UI/Buttons/Blue_Buttons_Pixel.png?fileID=435495083&guid=6c86ab4e080da1b49afe16a7af05285b&type=3#Blue_Buttons_Pixel_136");
+    height: 30%;
+    background-color: rgba(188, 188, 188, 0);
+    border-left-color: rgba(255, 255, 255, 0);
+    border-right-color: rgba(255, 255, 255, 0);
+    border-top-color: rgba(255, 255, 255, 0);
+    border-bottom-color: rgba(255, 255, 255, 0);
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.button:hover {
+    scale: 1.1 1.1;
+    transition-duration: 0.35s;
+}
+
+.button:active {
+    background-color: rgba(0, 0, 0, 0);
+    opacity: 1;
+    -unity-background-image-tint-color: rgb(100, 100, 100);
+}

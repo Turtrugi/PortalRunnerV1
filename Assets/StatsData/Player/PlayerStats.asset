@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2569beab748fa634bbb0af452acb007c, type: 3}
+  m_Name: PlayerStats
+  m_EditorClassIdentifier: 
+  baseAttackDamage: 10
+  baseMaxHealth: 100
+  baseMoveSpeed: 5
+  baseAttackKnockBack: {x: 100, y: 0}
+  baseMaxStamina: 2
+  baseHealPercentPerKill: 10
+  baseStaminaPercentPerSecond: 20
+  baseJumpStrength: 300
+  baseStaminaCostPerAction: 1
+  walkSpeedPercent: 50
+  maxWalkSpeed: 15
+  groundAttacksClips:
+  - {fileID: 7400000, guid: 206e8f3952cce2244b8b89d7aea7c42a, type: 2}
+  - {fileID: 7400000, guid: 2372c869ce6976b4dbcf8d9aea3e9253, type: 2}
+  airAttackClips:
+  - {fileID: 7400000, guid: 09fe6807a93a0664da02368ab9452ac8, type: 2}
+  - {fileID: 7400000, guid: 6e017a72caabe614db78e63c2375c046, type: 2}
